@@ -1,0 +1,32 @@
+[
+  {
+    "id": "novel-full-1",
+    "url": "小说txt/诸神愚戏(1-500章).txt",
+    "type": "novel",
+    "retrieved_at": "2026-06-10",
+    "title": "诸神愚戏 第1-500章",
+    "cover": "正文500章",
+    "status": "success",
+    "note": "本地txt文件，直接读取"
+  },
+  {
+    "id": "novel-full-2",
+    "url": "小说txt/诸神愚戏(501-1000章).txt",
+    "type": "novel",
+    "retrieved_at": "2026-06-10",
+    "title": "诸神愚戏 第501-1000章",
+    "cover": "正文500章",
+    "status": "success",
+    "note": "本地txt文件，直接读取"
+  },
+  {
+    "id": "novel-full-3",
+    "url": "小说txt/诸神愚戏(1001-1488章).txt",
+    "type": "novel",
+    "retrieved_at": "2026-06-10",
+    "title": "诸神愚戏 第1001-1488章",
+    "cover": "正文460章+番外",
+    "status": "success",
+    "note": "本地txt文件，直接读取。实际含1460章正文+番外"
+  }
+]
